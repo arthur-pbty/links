@@ -8,5 +8,14 @@
     "foot": "LIENS  •  RÉSEAUX  •  CONTACT",
     "code1": "$ open links",
     "code2": "instagram / youtube / github"
+  },
+  "card_en": {
+    "kicker": "MY LINKS  /  CONTACT & SOCIALS",
+    "badge": "CONTACT  +  SOCIALS",
+    "d1": "Get in touch, follow me,",
+    "d2": "find my projects",
+    "foot": "LINKS  •  SOCIALS  •  CONTACT",
+    "code1": "$ open links",
+    "code2": "instagram / youtube / github"
   }
 }
